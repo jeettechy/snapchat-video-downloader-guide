@@ -1,4 +1,4 @@
-# Snapchat Video Downloader – Complete Guide to Saving Public Stories, Spotlights & Snaps (2026)
+# Snapchat Video Downloader – Complete Guide to Saving Public Stories, Spotlights & Snaps
 
 Managing and archiving short-form video content has become essential for creators, social media managers, and everyday users. While Snapchat makes it simple to share ephemeral moments, saving public Spotlights, creator Stories, or shared clips directly to your device gallery in original resolution often comes with limitations.
 
