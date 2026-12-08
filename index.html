@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snapchat Video Downloader &amp; Story Viewer Utility (2026) | GetInDevice</title>
+  <meta name="description" content="Open-source browser utility and technical documentation for validating public Snapchat Spotlight URLs, checking Story formats, and saving 1080p HD MP4 clips via GetInDevice.">
+  <meta name="keywords" content="Snapchat Video Downloader, Snapchat Story Viewer, Download Snapchat Spotlight MP4, Save Public Snapchat Stories, GetInDevice">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jeettechy.github.io/snapchat-video-downloader-guide/">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data for Google Indexing -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Snapchat URL Validator & Media Guide",
+        "url": "https://jeettechy.github.io/snapchat-video-downloader-guide/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "Browser-based Snapchat link inspector and guide to saving public Spotlight videos and creator Stories in HD MP4 format.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I download public Snapchat Spotlight videos in HD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Copy the public Spotlight share link from Snapchat, paste it into the GetInDevice Snapchat Video Downloader, and save the direct MP4 stream without watermarks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I view public Snapchat Stories without logging in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, public creator Stories can be previewed and saved using a public Story URL or username on the GetInDevice Snapchat Story Viewer without account credentials."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="badge">v2.4 Utility</span>
+        <h1>Snapchat Media Parser &amp; Downloader Guide</h1>
+      </div>
+      <nav class="header-links">
+        <a href="https://getindevice.com/snapchat-downloader/" target="_blank" rel="noopener">Video Downloader</a>
+        <a href="https://getindevice.com/snapchat-story-downloader-viewer/" target="_blank" rel="noopener">Story Viewer</a>
+        <a href="https://github.com/jeettechy/snapchat-video-downloader-guide" target="_blank" rel="noopener">GitHub Repo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Action Banner -->
+    <section class="hero-card">
+      <h2>Direct Browser-Based Snapchat Video &amp; Story Extraction</h2>
+      <p>Inspect public Snapchat Spotlight links, validate creator usernames, and launch direct 1080p MP4 extraction without third-party mobile apps, watermarks, or account logins.</p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://getindevice.com/snapchat-downloader/" target="_blank" rel="noopener">Launch Snapchat Video Downloader &rarr;</a>
+        <a class="btn btn-secondary" href="https://getindevice.com/snapchat-story-downloader-viewer/" target="_blank" rel="noopener">Launch Snapchat Story Viewer &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Interactive Inspector Tool -->
+    <section class="card" id="inspector">
+      <div class="card-header">
+        <h3>Interactive Snapchat URL &amp; Username Inspector</h3>
+        <div class="tabs">
+          <button class="tab-btn active" data-mode="url">Spotlight / Story URL</button>
+          <button class="tab-btn" data-mode="username">Public Username</button>
+        </div>
+      </div>
+
+      <div class="inspector-body">
+        <label id="inputLabel" for="mediaInput">Paste a public Snapchat share URL:</label>
+        <div class="input-row">
+          <input type="text" id="mediaInput" placeholder="https://www.snapchat.com/spotlight/W7_EDlXWTBiXAEEniNoMPwAAY..." autocomplete="off">
+          <button id="analyzeBtn" class="btn btn-dark">Inspect &amp; Verify</button>
+          <button id="sampleBtn" class="btn btn-outline" title="Load sample URL">Sample</button>
+        </div>
+
+        <div id="outputPanel" class="output-panel hidden">
+          <div class="status-bar" id="statusBar"></div>
+          <div class="meta-grid" id="metaGrid"></div>
+          <div id="actionRedirect" class="redirect-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Cards Grid -->
+    <section class="grid-3">
+      <article class="mini-card">
+        <h4>Zero-Login Architecture</h4>
+        <p>Server-side URL resolution fetches publicly accessible CDN streams without requesting your Snapchat session cookies or credentials.</p>
+      </article>
+      <article class="mini-card">
+        <h4>Original H.264 MP4 Stream</h4>
+        <p>Avoids screen-recording bitrate loss, status bar overlays, and re-encoding artifacts by pulling native MP4 containers.</p>
+      </article>
+      <article class="mini-card">
+        <h4>Cross-Platform Compatibility</h4>
+        <p>Works natively across Android Chrome, iOS Safari (Files app integration), Windows, and macOS browsers.</p>
+      </article>
+    </section>
+
+    <!-- Filterable Technical Comparison Table -->
+    <section class="card">
+      <div class="card-header">
+        <h3>Media Extraction Method Comparison</h3>
+        <input type="text" id="tableFilter" class="filter-input" placeholder="Filter specs (e.g., 1080p, iOS, Watermark)...">
+      </div>
+      <div class="table-wrap">
+        <table id="specTable">
+          <thead>
+            <tr>
+              <th>Feature / Parameter</th>
+              <th>GetInDevice Web Utility</th>
+              <th>Manual Screen Recording</th>
+              <th>Third-Party Mobile Apps</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Output Video Quality</strong></td>
+              <td>Up to 1080p Full HD (Source MP4)</td>
+              <td>Compressed screen resolution</td>
+              <td>Often capped at 720p</td>
+            </tr>
+            <tr>
+              <td><strong>Snapchat Account Login</strong></td>
+              <td>Not required (100% login-free)</td>
+              <td>Requires active app login</td>
+              <td>Frequently requests credentials</td>
+            </tr>
+            <tr>
+              <td><strong>Watermarks &amp; UI Overlays</strong></td>
+              <td>Clean video, zero watermarks</td>
+              <td>Includes battery, clock &amp; UI icons</td>
+              <td>Adds app watermark unless paid</td>
+            </tr>
+            <tr>
+              <td><strong>Story Username Lookup</strong></td>
+              <td>Supported via Story Viewer</td>
+              <td>Manual search in app</td>
+              <td>Limited support</td>
+            </tr>
+            <tr>
+              <td><strong>Device Support</strong></td>
+              <td>Android, iOS Safari, Windows, Mac</td>
+              <td>Mobile OS only</td>
+              <td>Platform locked (APK / IPA)</td>
+            </tr>
+            <tr>
+              <td><strong>Storage Footprint</strong></td>
+              <td>0 MB (Runs in browser)</td>
+              <td>High temporary cache usage</td>
+              <td>50 MB – 150 MB app install</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Audio & Documentation Cross-Links -->
+    <section class="card">
+      <h3>Related Documentation &amp; Audio Walkthrough</h3>
+      <ul class="resource-list">
+        <li><strong>Official Video Downloader:</strong> <a href="https://getindevice.com/snapchat-downloader/" target="_blank" rel="noopener">https://getindevice.com/snapchat-downloader/</a></li>
+        <li><strong>Official Story Viewer &amp; Downloader:</strong> <a href="https://getindevice.com/snapchat-story-downloader-viewer/" target="_blank" rel="noopener">https://getindevice.com/snapchat-story-downloader-viewer/</a></li>
+        <li><strong>Spotify Tech Podcast Episode:</strong> <a href="https://open.spotify.com/show/" target="_blank" rel="noopener">How to View &amp; Download Public Snapchat Stories in HD (No App Needed)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Open-Source Media Documentation &amp; Link Validator &bull; Powered by <a href="https://getindevice.com/snapchat-downloader/">GetInDevice</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
