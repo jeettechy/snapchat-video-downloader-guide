@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jeettechy.github.io/snapchat-video-downloader-guide/sitemap.xml
