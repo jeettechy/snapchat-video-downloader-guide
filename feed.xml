@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Snapchat Video Downloader &amp; Story Viewer Documentation</title>
+  <subtitle>Technical guides and browser utilities for saving public Snapchat videos and stories in HD.</subtitle>
+  <link href="https://jeettechy.github.io/snapchat-video-downloader-guide/feed.xml" rel="self"/>
+  <link href="https://jeettechy.github.io/snapchat-video-downloader-guide/"/>
+  <updated>2026-12-08T12:00:00Z</updated>
+  <id>https://jeettechy.github.io/snapchat-video-downloader-guide/</id>
+
+  <entry>
+    <title>Snapchat Video Downloader &amp; URL Inspector Utility</title>
+    <link href="https://jeettechy.github.io/snapchat-video-downloader-guide/"/>
+    <id>https://jeettechy.github.io/snapchat-video-downloader-guide/index.html</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>Interactive Snapchat Spotlight URL validator and technical guide for downloading clean 1080p MP4 videos via GetInDevice.</summary>
+  </entry>
+
+  <entry>
+    <title>Anonymous Snapchat Story Viewer &amp; Downloader Guide</title>
+    <link href="https://jeettechy.github.io/snapchat-video-downloader-guide/story-viewer-guide.html"/>
+    <id>https://jeettechy.github.io/snapchat-video-downloader-guide/story-viewer-guide.html</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>How to view and archive public Snapchat creator Stories by username or link without logging into an account.</summary>
+  </entry>
+</feed>
