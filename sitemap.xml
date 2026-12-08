@@ -3,7 +3,13 @@
   <url>
     <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/</loc>
     <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/story-viewer-guide.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>
