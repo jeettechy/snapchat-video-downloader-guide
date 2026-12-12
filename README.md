@@ -113,6 +113,5 @@ No. Processing a public share link through a web browser does not trigger any sc
 * **Responsible Use Guide:** [Copyright, consent, and privacy considerations](https://jeettechy.github.io/snapchat-video-downloader-guide/responsible-use-guide.html)
 * **Video Format Guide:** [MP4 containers, codecs, and playback tips](https://jeettechy.github.io/snapchat-video-downloader-guide/video-format-guide.html)
 * **How to Use the Inspector:** [Step-by-step guide to checking a public share link](https://jeettechy.github.io/snapchat-video-downloader-guide/how-to-use.html)
-* **Indexing Readiness Checker:** [Check sitemap coverage and crawlability signals](https://jeettechy.github.io/snapchat-video-downloader-guide/indexing-checker.html)
 * **Technical Breakdown (Substack):** [Why Screen Recording Ruins Snapchat Video Quality](https://techyjeet.substack.com/p/why-screen-recording-ruins-snapchat)
 * **Audio Walkthrough (Spotify Podcast):** [How to View & Download Public Snapchat Stories in HD](https://open.spotify.com/episode/2mHkmFrh6Vil5P9hAoLSb2)
