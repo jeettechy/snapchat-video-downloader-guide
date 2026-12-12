@@ -46,4 +46,12 @@
     <updated>2026-12-12T08:21:27Z</updated>
     <summary>Step-by-step instructions for checking a public share link and understanding the third-party handoff.</summary>
   </entry>
+
+  <entry>
+    <title>Indexing Readiness Checker</title>
+    <link href="https://jeettechy.github.io/snapchat-video-downloader-guide/indexing-checker.html"/>
+    <id>https://jeettechy.github.io/snapchat-video-downloader-guide/indexing-checker.html</id>
+    <updated>2026-12-12T10:09:51Z</updated>
+    <summary>Check published pages for sitemap coverage, canonical metadata, and host-level robots.txt availability.</summary>
+  </entry>
 </feed>
