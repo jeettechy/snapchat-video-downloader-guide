@@ -79,6 +79,8 @@ body {
 
 .header-links {
   display: flex;
+  flex-wrap: wrap;
+  row-gap: 8px;
   gap: 20px;
 }
 
