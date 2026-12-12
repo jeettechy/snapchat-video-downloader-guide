@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/story-viewer-guide.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/responsible-use-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://jeettechy.github.io/snapchat-video-downloader-guide/video-format-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
